@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Windows/1. Office/3. PowerPoint.md",
+                "file": "Linux/Fundamentos/01_Introducao-ao-Linux.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "3. PowerPoint"
+              "title": "01_Introducao-ao-Linux"
             }
           }
         ]
@@ -186,8 +186,12 @@
   },
   "active": "b848a1215792fa32",
   "lastOpenFiles": [
-    "Linux/Administracao/08_Gerenciamento-de-Grupos.md",
+    "Linux/Fundamentos/06_Links-Simbolicos-Hard.md",
+    "Linux/Fundamentos/01_Introducao-ao-Linux.md",
+    "Linux/Fundamentos/03_Comandos-Basicos.md",
+    "Linux/Fundamentos/02_Estrutura-de-Diretorios.md",
     "Windows/1. Office/3. PowerPoint.md",
+    "Linux/Administracao/08_Gerenciamento-de-Grupos.md",
     "Windows/1. Office/Sem título",
     "Windows/1. Ferramenta.md",
     "Windows/Sem título.md",
@@ -219,10 +223,6 @@
     "6. Programação/Expressões regulares",
     "6. Programação/Sem título",
     "6. Programação/Python/1. Bibliotecas/1.7. re.md",
-    "6. Programação/Python/1. Bibliotecas/1.6. Socket.md",
-    "6. Programação/Python/1. Bibliotecas/1.5. PyPDF2.md",
-    "6. Programação/Python/1. Bibliotecas/1.4. pandas.md",
-    "6. Programação/Python/18. Tratamento de arquivo.md",
     "6. Programação/Python/2. Projetos/attachments/Pasted image 20260615144451.png",
     "6. Programação/Python/2. Projetos/attachments/Pasted image 20260615144443.png",
     "6. Programação/Python/2. Projetos/attachments/Pasted image 20260615144435.png",
