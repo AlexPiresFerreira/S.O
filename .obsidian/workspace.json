@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Windows/1. Office/2. Excel.md",
+                "file": "Windows/2. Servidor/2.1. DHCP/Instalação.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2. Excel"
+              "title": "Instalação"
             }
           }
         ]
@@ -184,13 +184,19 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "b848a1215792fa32",
+  "active": "45756af9d66e8685",
   "lastOpenFiles": [
+    "Windows/2. Servidor/2.2. Active Directory",
+    "Windows/2. Servidor/2.1. LDAP.md",
+    "Windows/2. Servidor/2.1. DHCP/desktop.ini",
+    "Windows/2. Servidor/2.1. DHCP",
+    "Windows/2. Servidor/2.1. DHCP/Instalação.md",
+    "Windows/2. Servidor/2.1. DHCP/Verificação.md",
+    "Windows/1. Office/2. Excel.md",
     "Windows/3. Comando.md",
     "Linux/01 - Inbox.md",
     "Linux/attachments/Pasted image 20261121130439.png",
     "Linux/attachments",
-    "Windows/1. Office/2. Excel.md",
     "Linux/Fundamentos/01_Introducao-ao-Linux.md",
     "Linux/Fundamentos/06_Links-Simbolicos-Hard.md",
     "Linux/Fundamentos/03_Comandos-Basicos.md",
@@ -199,10 +205,7 @@
     "Linux/Administracao/08_Gerenciamento-de-Grupos.md",
     "Windows/1. Office/Sem título",
     "Windows/1. Ferramenta.md",
-    "Windows/2. Servidor/2.1. LDAP.md",
     "Windows/2. Servidor/Sem título.md",
-    "Windows/2. Servidor/Verificação.md",
-    "Windows/2. Servidor/Instalação.md",
     "Windows/2. Servidor",
     "Windows/Sem título",
     "Windows/2. Servidor.md",
@@ -222,8 +225,6 @@
     "6. Programação/Python/1. Bibliotecas/1.8. ctypes.md",
     "6. Programação/Python/1. Bibliotecas/Sem título.md",
     "6. Programação/Expressões regulares/0. Geral.md",
-    "6. Programação/Expressões regulares",
-    "6. Programação/Sem título",
     "6. Programação/Python/2. Projetos/attachments/Pasted image 20260615144451.png",
     "6. Programação/Python/2. Projetos/attachments/Pasted image 20260615144443.png",
     "6. Programação/Python/2. Projetos/attachments/Pasted image 20260615144435.png",
